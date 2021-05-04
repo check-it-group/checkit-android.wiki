@@ -1,3 +1,3 @@
-[UI](https://www.figma.com/files/project/30302460/mobile) 
+[UI](https://www.figma.com/file/ezJcDgKIS915rU1b0OUJcE/UI) 
 
 [Board](https://trello.com/b/NS56HYSA/kanban)
